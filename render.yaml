@@ -1,0 +1,13 @@
+# Render Blueprint — deploys the ITIL 4 Foundation study app as a free static site.
+# Docs: https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: itil-study-app
+    runtime: static
+    buildCommand: ""
+    # Serve the app folder as the site root, so it loads at https://<name>.onrender.com/
+    staticPublishPath: itil
+    headers:
+      - path: /*
+        name: Cache-Control
+        value: no-cache

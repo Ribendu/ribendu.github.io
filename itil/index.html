@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ITIL 4 Foundation — Exam Prep</title>
+  <meta name="description" content="Study app for the ITIL 4 Foundation certification exam: notes, flashcards, practice quizzes and a full exam simulator.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>">
+</head>
+<body>
+
+<header>
+  <h1>🎓 ITIL 4 Foundation — Exam Prep</h1>
+  <p>Notes · Flashcards · Practice · Exam Simulator</p>
+</header>
+
+<nav id="nav">
+  <button data-view="home" class="active">🏠 Home</button>
+  <button data-view="notes">📖 Study Notes</button>
+  <button data-view="flash">🃏 Flashcards</button>
+  <button data-view="practice">✏️ Practice</button>
+  <button data-view="exam">⏱️ Exam Simulator</button>
+</nav>
+
+<main>
+
+  <!-- HOME -->
+  <section id="view-home" class="view active">
+    <div class="card">
+      <h2>Welcome!</h2>
+      <p class="sub">Your goal: pass the ITIL 4 Foundation exam — <b>40 questions, 60 minutes, 26 correct (65%) to pass</b>. Study the notes, drill the flashcards, practice by topic, then take full exam simulations until you consistently score 80%+.</p>
+      <div class="stat-grid">
+        <div class="stat"><div class="num" id="stat-questions">0</div><div class="lbl">Questions in bank</div></div>
+        <div class="stat"><div class="num" id="stat-answered">0</div><div class="lbl">Answered (practice)</div></div>
+        <div class="stat"><div class="num" id="stat-accuracy">–</div><div class="lbl">Practice accuracy</div></div>
+        <div class="stat"><div class="num" id="stat-best">–</div><div class="lbl">Best exam score</div></div>
+      </div>
+      <div id="exam-history"></div>
+    </div>
+    <div class="menu-grid">
+      <div class="menu-card" data-goto="notes"><div class="icon">📖</div><h3>Study Notes</h3><p>The full syllabus condensed: key concepts, guiding principles, dimensions, SVS, and all 15 practices.</p></div>
+      <div class="menu-card" data-goto="flash"><div class="icon">🃏</div><h3>Flashcards</h3><p>Flip-cards with the exact definitions and practice purposes the exam loves to quote.</p></div>
+      <div class="menu-card" data-goto="practice"><div class="icon">✏️</div><h3>Practice by Topic</h3><p>Untimed quizzes with instant feedback and explanations for every answer.</p></div>
+      <div class="menu-card" data-goto="exam"><div class="icon">⏱️</div><h3>Exam Simulator</h3><p>40 random questions, 60-minute countdown, real pass mark, full review at the end.</p></div>
+    </div>
+  </section>
+
+  <!-- NOTES -->
+  <section id="view-notes" class="view">
+    <div class="card">
+      <h2>📖 Study Notes</h2>
+      <p class="sub">Everything in the ITIL 4 Foundation syllabus, organized the way the exam tests it. Tap a section to expand.</p>
+    </div>
+    <div id="notes-acc"></div>
+  </section>
+
+  <!-- FLASHCARDS -->
+  <section id="view-flash" class="view">
+    <div class="card">
+      <h2>🃏 Flashcards</h2>
+      <p class="sub">Tap the card to flip it. The exam quotes these definitions almost word for word — learn them cold.</p>
+      <div class="flash-count" id="flash-count"></div>
+      <div class="flash-wrap">
+        <div class="flash-card" id="flash-card">
+          <div class="flash-face flash-front"><div class="term" id="flash-term"></div><div class="hint">tap to reveal</div></div>
+          <div class="flash-face flash-back" id="flash-def"></div>
+        </div>
+      </div>
+      <div class="flash-controls">
+        <button class="btn secondary" id="flash-prev">← Previous</button>
+        <button class="btn secondary" id="flash-shuffle">🔀 Shuffle</button>
+        <button class="btn" id="flash-next">Next →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRACTICE -->
+  <section id="view-practice" class="view">
+    <div id="practice-setup">
+      <div class="card">
+        <h2>✏️ Practice by Topic</h2>
+        <p class="sub">Untimed. You get instant feedback and an explanation after every answer.</p>
+        <div class="topic-list" id="topic-list"></div>
+      </div>
+    </div>
+    <div id="practice-quiz" style="display:none"></div>
+  </section>
+
+  <!-- EXAM -->
+  <section id="view-exam" class="view">
+    <div id="exam-setup">
+      <div class="card">
+        <h2>⏱️ Exam Simulator</h2>
+        <p class="sub">Exactly like the real thing: <b>40 random questions</b>, <b>60 minutes</b>, no feedback until the end. You need <b>26 correct (65%)</b> to pass. Full review with explanations when you finish.</p>
+        <button class="btn" id="exam-start">Start Exam →</button>
+      </div>
+    </div>
+    <div id="exam-quiz" style="display:none"></div>
+    <div id="exam-result" style="display:none"></div>
+  </section>
+
+</main>
+
+<footer>Unofficial study aid for the ITIL® 4 Foundation exam. ITIL® is a registered trademark of PeopleCert. Good luck — you've got this! 💪</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
