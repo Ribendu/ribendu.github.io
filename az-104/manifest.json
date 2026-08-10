@@ -1,0 +1,54 @@
+{
+  "id": "/",
+  "lang": "en",
+  "dir": "ltr",
+  "name": "AZ-104 Azure Administrator — Exam Prep",
+  "short_name": "AZ-104 Prep",
+  "description": "Study app for Microsoft exam AZ-104 (Azure Administrator Associate): notes, flashcards, practice quizzes and a full exam simulator.",
+  "categories": [
+    "education",
+    "productivity"
+  ],
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f3f7fc",
+  "theme_color": "#0f6cbd",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Flashcards — due today",
+      "short_name": "Flashcards",
+      "url": "./#view=flash"
+    },
+    {
+      "name": "Start an exam",
+      "short_name": "Exam",
+      "url": "./#view=exam"
+    },
+    {
+      "name": "Practice",
+      "short_name": "Practice",
+      "url": "./#view=practice"
+    },
+    {
+      "name": "Quiz Battle",
+      "short_name": "Battle",
+      "url": "./#view=battle"
+    }
+  ]
+}
