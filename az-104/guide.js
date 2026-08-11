@@ -12,10 +12,10 @@ const APP_GUIDE = {
     sections: [
       { h: "1 · What this app is",
         p: ["A self-contained study tool for Microsoft exam AZ-104: Microsoft Azure Administrator. It runs entirely in your browser, works offline once opened, and keeps everything you do on your own device.",
-            "It is an unofficial study aid. It is not affiliated with or endorsed by Microsoft, and it is not a substitute for hands-on practice in a real Azure subscription. Every question and explanation is original, written to match the published skills outline rather than to reproduce any exam."],
-        ul: ["307 questions in the main bank, tagged by skill area",
+            "It is an unofficial study aid. It is not affiliated with or endorsed by Microsoft, and it is not a substitute for hands-on practice in a real Azure subscription. Every question and explanation is original, written to match the official study guide for AZ-104, Skills measured as of April 17, 2026, rather than to reproduce any exam."],
+        ul: ["314 questions in the main bank, tagged by skill area",
              "2 self-contained practice papers of 50 questions each, weighted like the real exam",
-             "131 flashcards, 10 study-note sections and a 69-term glossary",
+             "117 flashcards, 10 study-note sections and a 64-term glossary",
              "Free, offline, no account and no tracking"] },
 
       { h: "2 · The exam you are preparing for",
@@ -49,7 +49,7 @@ const APP_GUIDE = {
              "Every wrong answer in practice links straight to the section that explains it"] },
 
       { h: "6 · Flashcards",
-        p: ["131 cards covering the service names, limits and defaults the exam tests directly. Spaced repetition schedules them for you using Leitner boxes, so cards you find hard come back sooner."],
+        p: ["117 cards covering the service names, limits and defaults the exam tests directly. Spaced repetition schedules them for you using Leitner boxes, so cards you find hard come back sooner."],
         ul: ["Tap or press Space to flip; swipe left and right on a phone",
              "\"I knew it\" promotes a card, \"Study again\" demotes it",
              "The Learning filter shows only what is due today",

@@ -5,12 +5,12 @@ Same engine as the ITIL Foundation study app, with the syllabus, exam shape and
 question bank swapped for AZ-104.
 
 - 📖 10 study-note sections covering all five skill areas, with comparison tables for the pairs that decide most wrong answers (availability sets vs zones, Backup vs Site Recovery, service vs private endpoints, RBAC vs Policy, the six redundancy options)
-- 🃏 131 flashcards with spaced repetition (Leitner boxes, daily due queue) and text-to-speech
-- ✏️ Practice quizzes by skill area with an explanation for every answer — a 307-question bank
+- 🃏 117 flashcards with spaced repetition (Leitner boxes, daily due queue) and text-to-speech
+- ✏️ Practice quizzes by skill area with an explanation for every answer — a 314-question bank
 - ⏱️ Exam simulator: **50 questions, 100 minutes, 35/50 (70%) to pass**, weighted to the published skills-measured percentages, with five modes (Warm-up, Realistic, Hard, Focus, Untimed), flag-for-review, a question map and auto-save
 - 📄 Two self-contained practice papers of 50 scenario questions each, which never affect XP, coins or history
 - 🔁 "Review my mistakes" deck with spaced repetition and 🎯 an adaptive "Focus mix" weighted toward your weakest areas
-- 🤔 "I guessed" marking sends lucky guesses back to the review deck; 🔎 searchable EN↔ES / EN↔PT glossary, plus a 69-term concept glossary with exam tips
+- 🤔 "I guessed" marking sends lucky guesses back to the review deck; 🔎 searchable EN↔ES / EN↔PT glossary, plus a 64-term concept glossary with exam tips
 - 🧭 Exam readiness indicator, 🔥 daily goal and streak, per-question miss counters, 📅 a guided 14-day study plan
 - 🎮 Quiz Battle — Classic, Lightning and Sudden death — pass-and-play for 2-4 players plus shareable challenge links
 - 🎮 Gamification: XP with Azure-themed ranks, combo multipliers, daily and weekly missions, a 13-achievement trophy case, and a coin shop with accent themes, avatars and power-ups
@@ -64,32 +64,31 @@ Render as a free static site with the security headers already configured.
 
 ## Content accuracy
 
-The bank was audited module by module against the structure of the official
-AZ-104 courseware (11 modules, from Administer Identity through Administer
-Monitoring) and extended where a unit was thin — Azure tooling and Resource
-Manager, Azure Firewall and DNS, intersite connectivity, the MARS agent and
-Network Watcher. No courseware text is reproduced: the questions, notes and
-flashcards are original.
+The bank is aligned to the official study guide for Exam AZ-104, **Skills
+measured as of April 17, 2026**. Every question maps to a bullet in that
+outline.
 
-A third pass then audited the bank against current Microsoft documentation
-(August 2026) and added the behaviour that has changed since the courseware was
-written: the retirement of NSG flow logs and the move to virtual network flow
-logs, the retirement of Basic SKU public IPs, the Azure Bastion SKU tiers, the
-Log Analytics agent retirement and the Analytics/Basic/Auxiliary table plans, and
-Azure Backup's enhanced policies, immutable vaults and multi-user authorization.
+Two earlier passes were built from the older AZ-104T00 courseware and from
+current Microsoft Learn articles. When the official outline was checked against
+them, everything it does not measure was removed rather than left in the bank:
 
-The courseware predates the current exam in two ways, and the app follows the
-current exam rather than the book:
+| Removed | Why |
+| --- | --- |
+| VPN gateway, site-to-site and point-to-site, ExpressRoute, Virtual WAN | Intersite connectivity is not in the outline; it belongs to AZ-700 |
+| Azure Firewall | Not in the outline. Secure access is measured as NSGs, ASGs, Bastion, service and private endpoints |
+| Traffic Manager, Azure Front Door | Not in the outline. Load balancing is measured as "configure an internal or public load balancer" |
+| NAT Gateway, Azure DNS private resolver, Azure Update Manager | Not in the outline |
+| Azure Kubernetes Service | Containers are measured as Container Instances, Container Apps and Container Registry |
 
-- It still says Azure Active Directory rather than Microsoft Entra ID, and
-  predates changes such as the retirement of Basic SKU public IPs. Where the book
-  and current Microsoft Learn documentation disagree, the app follows Learn.
-- It teaches Azure Kubernetes Service as examinable. The current skills outline
-  covers containers as Azure Container Instances, Azure Container Apps and Azure
-  Container Registry, so no AKS content is included — AKS appears only as a
-  distractor in "which container service should you use" questions.
+Application Gateway is kept: it is not a bullet, but it is one of the
+documentation links the study guide points candidates at, and "troubleshoot load
+balancing" is measured.
+
+The app also follows current Microsoft Learn where the courseware has aged —
+Microsoft Entra ID rather than Azure AD, the retirement of Basic SKU public IPs
+and of NSG flow logs, the Azure Monitor Agent replacing the Log Analytics agent.
 
 Azure changes constantly. Where a limit, default or portal path matters, confirm
 it against current Microsoft Learn documentation before exam day. Nothing here is
-reproduced from a real exam; every question, flashcard and note was written for
-this app.
+reproduced from a real exam or from the courseware; every question, flashcard and
+note was written for this app.
