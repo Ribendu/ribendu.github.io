@@ -4,13 +4,13 @@ Study app for Microsoft exam **AZ-104: Microsoft Azure Administrator**, fully of
 Same engine as the ITIL Foundation study app, with the syllabus, exam shape and
 question bank swapped for AZ-104.
 
-- 📖 Study notes covering all five skill areas, with comparison tables for the pairs that decide most wrong answers (availability sets vs zones, Backup vs Site Recovery, service vs private endpoints, RBAC vs Policy, the six redundancy options)
-- 🃏 101 flashcards with spaced repetition (Leitner boxes, daily due queue) and text-to-speech
-- ✏️ Practice quizzes by skill area with an explanation for every answer — a 192-question bank
+- 📖 10 study-note sections covering all five skill areas, with comparison tables for the pairs that decide most wrong answers (availability sets vs zones, Backup vs Site Recovery, service vs private endpoints, RBAC vs Policy, the six redundancy options)
+- 🃏 125 flashcards with spaced repetition (Leitner boxes, daily due queue) and text-to-speech
+- ✏️ Practice quizzes by skill area with an explanation for every answer — a 264-question bank
 - ⏱️ Exam simulator: **50 questions, 100 minutes, 35/50 (70%) to pass**, weighted to the published skills-measured percentages, with five modes (Warm-up, Realistic, Hard, Focus, Untimed), flag-for-review, a question map and auto-save
 - 📄 Two self-contained practice papers of 50 scenario questions each, which never affect XP, coins or history
 - 🔁 "Review my mistakes" deck with spaced repetition and 🎯 an adaptive "Focus mix" weighted toward your weakest areas
-- 🤔 "I guessed" marking sends lucky guesses back to the review deck; 🔎 searchable EN↔ES / EN↔PT glossary of Azure terms
+- 🤔 "I guessed" marking sends lucky guesses back to the review deck; 🔎 searchable EN↔ES / EN↔PT glossary, plus a 66-term concept glossary with exam tips
 - 🧭 Exam readiness indicator, 🔥 daily goal and streak, per-question miss counters, 📅 a guided 14-day study plan
 - 🎮 Quiz Battle — Classic, Lightning and Sudden death — pass-and-play for 2-4 players plus shareable challenge links
 - 🎮 Gamification: XP with Azure-themed ranks, combo multipliers, daily and weekly missions, a 13-achievement trophy case, and a coin shop with accent themes, avatars and power-ups
@@ -63,6 +63,17 @@ The app is a static site — any static host works. `render.yaml` deploys it on
 Render as a free static site with the security headers already configured.
 
 ## Content accuracy
+
+The bank was audited module by module against the structure of the official
+AZ-104 courseware (11 modules, from Administer Identity through Administer
+Monitoring) and extended where a unit was thin — Azure tooling and Resource
+Manager, Azure Firewall and DNS, intersite connectivity, AKS, the MARS agent and
+Network Watcher. No courseware text is reproduced: the questions, notes and
+flashcards are original.
+
+Note that the courseware predates several current behaviours (it still says Azure
+AD rather than Microsoft Entra ID, and Basic SKU public IPs were not yet retired).
+Where the two disagree, this app follows current Microsoft Learn documentation.
 
 Azure changes constantly. Where a limit, default or portal path matters, confirm
 it against current Microsoft Learn documentation before exam day. Nothing here is

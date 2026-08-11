@@ -13,9 +13,9 @@ const APP_GUIDE = {
       { h: "1 · What this app is",
         p: ["A self-contained study tool for Microsoft exam AZ-104: Microsoft Azure Administrator. It runs entirely in your browser, works offline once opened, and keeps everything you do on your own device.",
             "It is an unofficial study aid. It is not affiliated with or endorsed by Microsoft, and it is not a substitute for hands-on practice in a real Azure subscription. Every question and explanation is original, written to match the published skills outline rather than to reproduce any exam."],
-        ul: ["192 questions in the main bank, tagged by skill area",
+        ul: ["264 questions in the main bank, tagged by skill area",
              "2 self-contained practice papers of 50 questions each, weighted like the real exam",
-             "101 flashcards, 9 study-note sections and a 56-term glossary",
+             "125 flashcards, 10 study-note sections and a 66-term glossary",
              "Free, offline, no account and no tracking"] },
 
       { h: "2 · The exam you are preparing for",
@@ -41,7 +41,7 @@ const APP_GUIDE = {
              "The Smart session button picks whatever matters most right now — due flashcards, your weakest area, or your outstanding mistakes"] },
 
       { h: "5 · Study Notes",
-        p: ["The whole skills outline condensed into nine sections, organised the way the exam asks about it rather than the way the documentation is laid out.",
+        p: ["The whole skills outline condensed into ten sections, organised the way the exam asks about it rather than the way the documentation is laid out.",
             "Comparison tables cover the pairs that decide most wrong answers: availability sets versus zones, Backup versus Site Recovery, service endpoints versus private endpoints, RBAC versus Policy, and the six storage redundancy options."],
         ul: ["Search across every section, with matches highlighted",
              "An EN ↔ ES / EN ↔ PT glossary of Azure terminology",
@@ -49,7 +49,7 @@ const APP_GUIDE = {
              "Every wrong answer in practice links straight to the section that explains it"] },
 
       { h: "6 · Flashcards",
-        p: ["101 cards covering the service names, limits and defaults the exam tests directly. Spaced repetition schedules them for you using Leitner boxes, so cards you find hard come back sooner."],
+        p: ["125 cards covering the service names, limits and defaults the exam tests directly. Spaced repetition schedules them for you using Leitner boxes, so cards you find hard come back sooner."],
         ul: ["Tap or press Space to flip; swipe left and right on a phone",
              "\"I knew it\" promotes a card, \"Study again\" demotes it",
              "The Learning filter shows only what is due today",
