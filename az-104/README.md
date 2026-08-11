@@ -5,12 +5,12 @@ Same engine as the ITIL Foundation study app, with the syllabus, exam shape and
 question bank swapped for AZ-104.
 
 - 📖 10 study-note sections covering all five skill areas, with comparison tables for the pairs that decide most wrong answers (availability sets vs zones, Backup vs Site Recovery, service vs private endpoints, RBAC vs Policy, the six redundancy options)
-- 🃏 120 flashcards with spaced repetition (Leitner boxes, daily due queue) and text-to-speech
-- ✏️ Practice quizzes by skill area with an explanation for every answer — a 255-question bank
+- 🃏 131 flashcards with spaced repetition (Leitner boxes, daily due queue) and text-to-speech
+- ✏️ Practice quizzes by skill area with an explanation for every answer — a 307-question bank
 - ⏱️ Exam simulator: **50 questions, 100 minutes, 35/50 (70%) to pass**, weighted to the published skills-measured percentages, with five modes (Warm-up, Realistic, Hard, Focus, Untimed), flag-for-review, a question map and auto-save
 - 📄 Two self-contained practice papers of 50 scenario questions each, which never affect XP, coins or history
 - 🔁 "Review my mistakes" deck with spaced repetition and 🎯 an adaptive "Focus mix" weighted toward your weakest areas
-- 🤔 "I guessed" marking sends lucky guesses back to the review deck; 🔎 searchable EN↔ES / EN↔PT glossary, plus a 64-term concept glossary with exam tips
+- 🤔 "I guessed" marking sends lucky guesses back to the review deck; 🔎 searchable EN↔ES / EN↔PT glossary, plus a 69-term concept glossary with exam tips
 - 🧭 Exam readiness indicator, 🔥 daily goal and streak, per-question miss counters, 📅 a guided 14-day study plan
 - 🎮 Quiz Battle — Classic, Lightning and Sudden death — pass-and-play for 2-4 players plus shareable challenge links
 - 🎮 Gamification: XP with Azure-themed ranks, combo multipliers, daily and weekly missions, a 13-achievement trophy case, and a coin shop with accent themes, avatars and power-ups
@@ -70,6 +70,13 @@ Monitoring) and extended where a unit was thin — Azure tooling and Resource
 Manager, Azure Firewall and DNS, intersite connectivity, the MARS agent and
 Network Watcher. No courseware text is reproduced: the questions, notes and
 flashcards are original.
+
+A third pass then audited the bank against current Microsoft documentation
+(August 2026) and added the behaviour that has changed since the courseware was
+written: the retirement of NSG flow logs and the move to virtual network flow
+logs, the retirement of Basic SKU public IPs, the Azure Bastion SKU tiers, the
+Log Analytics agent retirement and the Analytics/Basic/Auxiliary table plans, and
+Azure Backup's enhanced policies, immutable vaults and multi-user authorization.
 
 The courseware predates the current exam in two ways, and the app follows the
 current exam rather than the book:
